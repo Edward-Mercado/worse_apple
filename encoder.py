@@ -8,7 +8,7 @@ THRESHOLD = 128
 
 
 def encode_video(input_file, output_file):
-    TARGET_FPS = 24
+    TARGET_FPS = 12
 
     video = cv2.VideoCapture(input_file)
 
@@ -87,3 +87,4 @@ if __name__ == "__main__":
     encode_video(args.input, args.output)
     
 # run: python3 encoder.py bad_apple.mp4 -o frames.txt
+# 1ww7sREyQpjGCuWaMuSBn702KYSk0y2xb
